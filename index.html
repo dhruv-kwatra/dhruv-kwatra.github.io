@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Kwatra — AI & ML Engineer</title>
+  <meta name="description" content="Dhruv Kwatra — AI & ML Engineer, Researcher, and Community Builder. B.Tech AIML student at VIPS Delhi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── LOADING SCREEN ── -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-name">DK</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Dhruv<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Hello, I'm</p>
+      <h1 class="hero-name">Dhruv Kwatra</h1>
+      <h2 class="hero-role">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-tagline">
+        Building AI-powered solutions, conducting impactful research,<br class="br-desktop" />
+        and empowering students through technology and mentorship.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        <a href="#" class="btn btn-outline" download>Download CV</a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">🏆 Hackathon Winner</span>
+        <span class="badge">🎓 VIPS Delhi</span>
+        <span class="badge">🌐 International Presenter</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section id="stats" aria-label="Statistics">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-number" data-target="1000">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Community Members</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Certifications</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+        <p class="stat-label">Major AI Projects</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-target="1">0</span><span class="stat-suffix"></span>
+        <p class="stat-label">Intl. Conference</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">The person behind the code</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>B.Tech student specialising in Artificial Intelligence & Machine Learning</strong>
+            at Vivekananda Institute of Professional Studies, Delhi — currently maintaining a
+            <strong>SGPA of 8.26/10</strong>.
+          </p>
+          <p>
+            My work spans machine learning, LLM-powered applications, AI agents, software
+            development, research, and community building. I believe technology becomes
+            meaningful only when it creates genuine opportunities for people.
+          </p>
+          <p>
+            I've presented research at an international conference, founded a 1000-member
+            student community, led a university coding club, and actively mentor students
+            through educational initiatives.
+          </p>
+          <div class="about-langs">
+            <span class="lang-tag">🇬🇧 English</span>
+            <span class="lang-tag">🇮🇳 Hindi</span>
+            <span class="lang-tag">🇩🇪 German (B1)</span>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-inner">
+            <div class="about-edu">
+              <div class="about-edu-icon">🎓</div>
+              <div>
+                <p class="edu-degree">B.Tech — AI &amp; Machine Learning</p>
+                <p class="edu-inst">Vivekananda Institute of Professional Studies</p>
+                <p class="edu-loc">Delhi, India</p>
+                <p class="edu-sgpa">SGPA: <strong>8.26 / 10</strong></p>
+              </div>
+            </div>
+            <hr class="about-divider" />
+            <ul class="about-traits">
+              <li>⚡ ML &amp; Deep Learning</li>
+              <li>🤖 LLM Applications &amp; AI Agents</li>
+              <li>🔬 Research &amp; Publication</li>
+              <li>🎤 Public Speaking &amp; Leadership</li>
+              <li>🌱 Community Building</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Technical Skills</div>
+      <h2 class="section-title reveal">What I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">💻</span> Programming Languages</h3>
+          <div class="skill-tags">
+            <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🌐</span> Web Development</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span><span>Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🧠</span> AI &amp; Machine Learning</h3>
+          <div class="skill-tags">
+            <span>Machine Learning</span><span>Deep Learning</span><span>Prompt Engineering</span><span>LLM Applications</span><span>AI Agents</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">📊</span> Data Science</h3>
+          <div class="skill-tags">
+            <span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Scikit-Learn</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🗄️</span> Databases &amp; Tools</h3>
+          <div class="skill-tags">
+            <span>SQL</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Google Colab</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><span class="skill-icon">🔑</span> Core Concepts</h3>
+          <div class="skill-tags">
+            <span>DSA</span><span>OOP</span><span>DBMS</span><span>Leadership</span><span>Public Speaking</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-label reveal">Work Experience</div>
+      <h2 class="section-title reveal">Where I've contributed</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Content &amp; Outreach Lead</h3>
+                <p class="timeline-org">Viksit Prayas Foundation</p>
+              </div>
+              <span class="timeline-date">Mar 2025 – Present</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Led social media campaigns driving wider student engagement</li>
+              <li>Managed outreach initiatives and community partnerships</li>
+              <li>Organised events connecting students with opportunities</li>
+              <li>Increased platform reach and active student participation</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">German Language Tutor</h3>
+                <p class="timeline-org">Effortz Tutorials</p>
+              </div>
+              <span class="timeline-date">Previous</span>
+            </div>
+            <ul class="timeline-duties">
+              <li>Taught German to students from classes 6 – 12</li>
+              <li>Improved academic performance through structured lessons</li>
+              <li>Conducted spoken communication and pronunciation sessions</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Projects</div>
+      <h2 class="section-title reveal">Things I've built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal featured">
+          <div class="project-badge">🏆 1st Runner-Up</div>
+          <div class="project-glow"></div>
+          <h3 class="project-title">Deep Research Agent</h3>
+          <p class="project-desc">
+            An AI-powered research assistant that automates information gathering,
+            summarisation, and knowledge organisation using LLM workflows and
+            advanced prompt engineering.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>LLMs</span><span>Prompt Engineering</span><span>AI Agents</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-award">🥈 Geek Room Hackathon</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <h3 class="project-title">AQI Prediction Model</h3>
+          <p class="project-desc">
+            Machine learning model for air quality prediction using environmental
+            datasets, feature engineering, and predictive analytics pipelines.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>ML</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <h3 class="project-title">Satellite-based AQI Forecasting</h3>
+          <p class="project-desc">
+            Applied AI techniques on satellite imagery data to analyse environmental
+            trends and forecast air quality patterns at scale.
+          </p>
+          <div class="project-tags">
+            <span>Deep Learning</span><span>Satellite Data</span><span>Forecasting</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESEARCH ── -->
+  <section id="research" class="section">
+    <div class="container">
+      <div class="section-label reveal">Research</div>
+      <h2 class="section-title reveal">Published work</h2>
+      <div class="research-card reveal">
+        <div class="research-icon">📄</div>
+        <div class="research-body">
+          <h3 class="research-title">
+            Advancing Sustainable Entrepreneurship in India: The Role of Circular Economy Practices in Green Startups
+          </h3>
+          <div class="research-meta">
+            <span class="research-conf">ICEIG 2025 International Conference</span>
+            <span class="research-venue">Jamia Millia Islamia, New Delhi</span>
+          </div>
+          <div class="research-highlights">
+            <span>📑 Peer-reviewed paper</span>
+            <span>🇮🇳 Startup India initiative</span>
+            <span>🌱 Viksit Bharat initiative</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ── -->
+  <section id="achievements" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Recognition</div>
+      <h2 class="section-title reveal">Milestones &amp; achievements</h2>
+      <div class="achievements-grid">
+
+        <div class="achievement-card reveal">
+          <span class="ach-icon">🥈</span>
+          <h4>1st Runner-Up</h4>
+          <p>Geek Room Hackathon</p>
+        </div>
+        <div class="achievement-card reveal">
+          <span class="ach-icon">💻</span>
+          <h4>Technical Head</h4>
+          <p>CODEX Club, VIPS</p>
+        </div>
+        <div class="achievement-card reveal">
+          <span class="ach-icon">🚀</span>
+          <h4>Founder &amp; CEO</h4>
+          <p>DaretoDegree — 1000+ Members</p>
+        </div>
+        <div class="achievement-card reveal">
+          <span class="ach-icon">🌐</span>
+          <h4>Campus Ambassador</h4>
+          <p>InternsElite</p>
+        </div>
+        <div class="achievement-card reveal">
+          <span class="ach-icon">🎙️</span>
+          <h4>International Presenter</h4>
+          <p>ICEIG 2025, Jamia Millia Islamia</p>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="section-label reveal" style="margin-top:4rem;">Certifications</div>
+      <div class="certs-grid">
+        <div class="cert-card reveal"><span>🎓</span><p>IIT Roorkee — Quantum Computing</p></div>
+        <div class="cert-card reveal"><span>🔒</span><p>IIT Roorkee — Cyber Security &amp; AI/ML</p></div>
+        <div class="cert-card reveal"><span>🏛️</span><p>CDAC Certification</p></div>
+        <div class="cert-card reveal"><span>📐</span><p>NPTEL — Essential Mathematics for ML</p></div>
+        <div class="cert-card reveal"><span>🐍</span><p>NPTEL — Python for Data Science</p></div>
+        <div class="cert-card reveal"><span>💼</span><p>NPTEL — Business Fundamentals for Entrepreneurs</p></div>
+        <div class="cert-card reveal"><span>🇩🇪</span><p>NPTEL — German I (Top 1%)</p></div>
+        <div class="cert-card reveal"><span>🏅</span><p>Goethe-Institut German Certification</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal">Let's build something together</h2>
+      <p class="contact-sub reveal">
+        Open to research collaborations, internship opportunities, and interesting conversations about AI.
+      </p>
+      <div class="contact-grid">
+        <a href="tel:+919999397178" class="contact-item reveal">
+          <span class="contact-icon">📞</span>
+          <div>
+            <p class="contact-type">Phone</p>
+            <p class="contact-value">+91-9999397178</p>
+          </div>
+        </a>
+        <a href="mailto:dhruvkwatra006@gmail.com" class="contact-item reveal">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <p class="contact-type">Email</p>
+            <p class="contact-value">dhruvkwatra006@gmail.com</p>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/dhruv-kwatra" target="_blank" rel="noopener" class="contact-item reveal">
+          <span class="contact-icon">🔗</span>
+          <div>
+            <p class="contact-type">LinkedIn</p>
+            <p class="contact-value">Connect with me</p>
+          </div>
+        </a>
+        <a href="https://github.com/dhruv-kwatra" target="_blank" rel="noopener" class="contact-item reveal">
+          <span class="contact-icon">💻</span>
+          <div>
+            <p class="contact-type">GitHub</p>
+            <p class="contact-value">View my code</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-logo">Dhruv<span>.</span></p>
+      <p class="footer-quote">"Technology becomes meaningful when it creates opportunities for people."</p>
+      <p class="footer-copy">© 2025 Dhruv Kwatra. Built with intention.</p>
+    </div>
+  </footer>
+
+  <!-- ── BACK TO TOP ── -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
